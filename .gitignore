@@ -1,0 +1,20 @@
+# Compilados
+*.class
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Gradle
+build/
+
+# Sistema
+.DS_Store
+Thumbs.db
